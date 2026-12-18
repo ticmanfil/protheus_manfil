@@ -42,7 +42,7 @@ user function RL06010()
 
 	/*Parametros para geração da impressão*/
 	local	lAdToLegacy	:= .T.,;
-			cPath		:= "C:\TEMP\",;
+			cPath		:= getTempPath(.T.,.F.),;	//"C:\TEMP\",;
 			lDisabeSetup	:= .T.				// .t. desabilita a tela de configuração de impressao
 
 	private	lImprimiu	:= .F.

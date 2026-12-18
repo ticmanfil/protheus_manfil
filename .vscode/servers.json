@@ -6,32 +6,31 @@
 	"permissions": {
 		"authorizationtoken": ""
 	},
-	"connectedServer": {},
+	"connectedServer": {
+		"id": "kz176dp845mxnibgoki0kc60pwgrt",
+		"type": "totvs_server_protheus",
+		"name": "CMP_GER",
+		"port": 7099,
+		"address": "192.168.0.203",
+		"buildVersion": "7.00.240223P",
+		"secure": false,
+		"includes": [
+			"C:\\Arquivos\\Workspace\\include"
+		],
+		"environments": [
+			"CMP_GER"
+		],
+		"username": "admin",
+		"environment": "CMP_GER",
+		"token": "djM6a3oxNzZkcDg0NW14bmliZ29raTBrYzYwcHdncnQ6MToxOTIuMTY4LjAuMjAzOjcwOTk6MDo3LjAwLjI0MDIyM1A6Mw==:djE6Q01QX0dFUjphZG1pbjo5WkNmMDhYZDJURTh1NTZrWENGZm9LbS9Na2FQK05NZit0VWF2Z2F5Y1A4PQ==|djI6MTc5NzYxMDg3MjowOjE6MQ==.vHOvDKA/vZu3IkDrkoU81fb40KTmObWAzU+iJkZJNTuWrx5p6s17HvvmEErUhQ8w4++Yapz81/qvySOTz+4SARNpUo3UgJy565xzZkB3CTUTb1zjGBoP+RNj4/8+PRlaJea+vB9vE79rwpn0lpXPsTwyyR0968/ZrbtHmOLaLK6HMgQHnB+ZzJs/M+eUS2hvyl9haC9/gH3iAMwnrgNnCdjwAu03p4VUjbjc4yQyU4ErrnOsPwdKstRgZuGoTQy6O5eUPUly/yXaex0++rbo8x+uZSmcJhLDpQskS35oOhSHD/iy5B8r7+KNhYrrWTfa9xVJJGTfAAl51kgbpv6P3A==",
+		"informations": {
+			"permissions": [],
+			"errorMessage": "",
+			"environmentDetectedType": "totvs_server_protheus",
+			"serverDetectedType": "totvs_server_protheus"
+		}
+	},
 	"configurations": [
-		{
-			"id": "9xiin2z6zjkmd3tx6ox5vumc62n56x",
-			"type": "totvs_server_protheus",
-			"name": "CMP_FIS",
-			"port": 5099,
-			"address": "192.168.0.209",
-			"buildVersion": "7.00.240223P",
-			"secure": false,
-			"includes": [
-				"C:\\Arquivos\\Protheus\\Workspace\\include"
-			],
-			"environments": [
-				"CMP_FIS"
-			],
-			"username": "admin",
-			"environment": "CMP_FIS",
-			"token": "djM6OXhpaW4yejZ6amttZDN0eDZveDV2dW1jNjJuNTZ4OjE6MTkyLjE2OC4wLjIwOTo1MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0ZJUzphZG1pbjptWlJTTnRHZ2NYU3R1L1N0dS9yWC96NFFTb2lEN2VWb2EvRllXUlUwYVNJPQ==|djI6MTc1OTMzODI3ODowOjE6MQ==.dCKjG1fotUaRxObADcB533VX6jozPReV2jLR3f8ttEQaG55ucFblp6jOgLkmJJKPEdQ5EwJJXmoOnEa54WHAhJlG6yY8GY3QYS+/Ug1ssgB5WziJGYlEPecfPPvXuikkqcnThsflnsEzc8Lop6zBawLNzGGSOc2ahlM2fHZSaKM8x8G1fOmsLQaL0Qdt0tiw4pfeWBd0juhqm6v+Y5aKq0Fg/v/yKjyg7O2eSLzoMlC0YPnKVRGh0moW+ZZYqLUWvuGPvJlrAXeLFw8uxfWsyyOPR4RqaRsRVM3jNBVTYkaqqQFjXXP3PurqaAO9xHIM+MM8CKwohA+SgZZWTPI7Zw==",
-			"informations": {
-				"permissions": [],
-				"errorMessage": "",
-				"environmentDetectedType": "totvs_server_protheus",
-				"serverDetectedType": "totvs_server_protheus"
-			}
-		},
 		{
 			"id": "xbrspmbhpefmdrlhr2wezxr6mieesa",
 			"type": "totvs_server_protheus",
@@ -57,10 +56,34 @@
 			}
 		},
 		{
-			"id": "zn6u8rw9i8emv0xw6840pwyhmto9c1",
+			"id": "xjd01j3dlakmwuxh7zq1u283rr2lfh",
+			"type": "totvs_server_protheus",
+			"name": "SLV1_GER",
+			"port": 5011,
+			"address": "192.168.0.203",
+			"buildVersion": "7.00.240223P",
+			"secure": false,
+			"includes": [
+				"C:\\Arquivos\\Workspace\\include"
+			],
+			"environments": [
+				"MANFIL_GER"
+			],
+			"username": "admin",
+			"environment": "MANFIL_GER",
+			"token": "djM6eGpkMDFqM2RsYWttd3V4aDd6cTF1MjgzcnIybGZoOjE6MTkyLjE2OC4wLjIwMzo1MDExOjA6Ny4wMC4yNDAyMjNQOjM=:djE6TUFORklMX0dFUjphZG1pbjpncDZzRHdGR3hCRjhiOGdPdWFtV0NpZ0FWeGxvVnlJbmFHZHFqd2lNSjBjPQ==|djI6MTc5NjIyNTgwMjowOjE6MQ==.r75eRtJhS9L7XSACl4gLDVdzyJW0aHYeo6YUUAyhgRRwQth17PXowHonWktlbP7mgdZmVtB3jxPUlF7lyAfJcj0hOBpt14YUpOJtvpPlDa6T+2TbAi6Im20MkJAFHR2TugwdS0vDw7JosKvwLfNY/UuUifsJF8amSr4MVPbNL/E5gM10k5Ae07zHXW7JxpgdyA2zZXGW5jabMRKVuyvhI/B5kuj1V7pfG9gUy249VztW9gQ+NK8IaKGADr2W3M3hA1TPN4hyBaFxECyo7i3zC35SzoAsmh36hnrJnHbIM4RQscCEb0b4n0DnxaslJ9QavJTv0GF60Sx1eMAnF1K5Nw==",
+			"informations": {
+				"permissions": [],
+				"errorMessage": "",
+				"environmentDetectedType": "totvs_server_protheus",
+				"serverDetectedType": "totvs_server_protheus"
+			}
+		},
+		{
+			"id": "kz176dp845mxnibgoki0kc60pwgrt",
 			"type": "totvs_server_protheus",
 			"name": "CMP_GER",
-			"port": 4099,
+			"port": 7099,
 			"address": "192.168.0.203",
 			"buildVersion": "7.00.240223P",
 			"secure": false,
@@ -72,7 +95,7 @@
 			],
 			"username": "admin",
 			"environment": "CMP_GER",
-			"token": "djM6em42dThydzlpOGVtdjB4dzY4NDBwd3lobXRvOWMxOjE6MTkyLjE2OC4wLjIwMzo0MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0dFUjphZG1pbjozVFFqYUxaWG1VblY1OVhCNWJwdkJJZ2ZQWWFkbXdkSUJBQm10S0ZVNjg4PQ==|djI6MTc5Mjc4NjcyOTowOjE6MQ==.F8Z3KZDw9bJMvLBMYmqbzTH4Ky0QOZPaYUhxkFGC4r2J9X8rtCUbc0Zziw6beGj3Fgjq9VCUeg5yxcNsAzauslwxLCZ8AMzXazo52DgooWlOVZq+W0s8X7Uaa88YB2zIn7P1UtM6s83GvS9x38AUKFCZMek931MiZrIs+juea4EqeDfGYGJJce95y3yq2zi3ogvc01errvF/oHetYMTOhH291AEqhWqDKHLuoSbrPNIcAiWx6eCcUWfsNBrmCswAxvOEU7Z/ne+IubtfilI6vuMTpQyt/O9jPI31f+GL4146JjPbvYkVmI7fbVApK8TLTsB4F42JOxdrvdrdYWPatg==",
+			"token": "djM6a3oxNzZkcDg0NW14bmliZ29raTBrYzYwcHdncnQ6MToxOTIuMTY4LjAuMjAzOjcwOTk6MDo3LjAwLjI0MDIyM1A6Mw==:djE6Q01QX0dFUjphZG1pbjo5WkNmMDhYZDJURTh1NTZrWENGZm9LbS9Na2FQK05NZit0VWF2Z2F5Y1A4PQ==|djI6MTc5NzYxMDg3MjowOjE6MQ==.vHOvDKA/vZu3IkDrkoU81fb40KTmObWAzU+iJkZJNTuWrx5p6s17HvvmEErUhQ8w4++Yapz81/qvySOTz+4SARNpUo3UgJy565xzZkB3CTUTb1zjGBoP+RNj4/8+PRlaJea+vB9vE79rwpn0lpXPsTwyyR0968/ZrbtHmOLaLK6HMgQHnB+ZzJs/M+eUS2hvyl9haC9/gH3iAMwnrgNnCdjwAu03p4VUjbjc4yQyU4ErrnOsPwdKstRgZuGoTQy6O5eUPUly/yXaex0++rbo8x+uZSmcJhLDpQskS35oOhSHD/iy5B8r7+KNhYrrWTfa9xVJJGTfAAl51kgbpv6P3A==",
 			"informations": {
 				"permissions": [],
 				"errorMessage": "",
@@ -81,22 +104,22 @@
 			}
 		},
 		{
-			"id": "tyfl3onzurnmvb782bdaob2b4idzec",
+			"id": "kxlf56fnbctmxrrw7fgd09femjytvb",
 			"type": "totvs_server_protheus",
-			"name": "DEV_GER",
+			"name": "CMP_FIS",
 			"port": 7099,
-			"address": "192.168.0.203",
+			"address": "192.168.0.209",
 			"buildVersion": "7.00.240223P",
 			"secure": false,
 			"includes": [
 				"C:\\Arquivos\\Workspace\\include"
 			],
 			"environments": [
-				"DEV_GER"
+				"CMP_FIS"
 			],
 			"username": "admin",
-			"environment": "DEV_GER",
-			"token": "djM6dHlmbDNvbnp1cm5tdmI3ODJiZGFvYjJiNGlkemVjOjE6MTkyLjE2OC4wLjIwMzo3MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6REVWX0dFUjphZG1pbjpySUxnek5ucUxySEtUN3ZCWHlSMFBxY2ZnK2tQWUJCQTh3ZmRLeThKOTVNPQ==|djI6MTc5MjE2OTE3NTowOjE6MQ==.g2XQotRZ3vmSDXYQx6wDXVlXTpZtbkNCnCBQ9NGqK36r2IYTbrlx255e/+captmcD2GkDFo2rLpPRxksW7tArtzq3MjnSyohDc1KG+jG2NrTnQe3Ge8D8Vjb7o024D0nAJUQtvoLUS/tUx1MAS+yxi7VvWI+e5iv8eYIMy3bzqeQvwbhnGL2HCHHoj8gsP57jRmkVMtmFOoXKSqmrMCh1t+sYCT95yNN81aUUE37Y9BUNSpSuTyp/ZrX+LM0nThjdEw59JBfjRHrM7LxvLOOSA5qG7UjEdL0r2kDlMtfWrPm/m5AZ3eJio73NWphNOQp4fl7bjWstQcgxVAX1dpBDA==",
+			"environment": "CMP_FIS",
+			"token": "djM6a3hsZjU2Zm5iY3RteHJydzdmZ2QwOWZlbWp5dHZiOjE6MTkyLjE2OC4wLjIwOTo3MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0ZJUzphZG1pbjoyeVpucGpDbndNRElCK0ZCNm9BaTE0dUpKQzRFRGl3alJOSTZDY3lkR0lzPQ==|djI6MTc5NzUyNTg1NTowOjE6MQ==.o8lNxZiYuxokDVt3VTIC4CHrXuB7X6BBJ7fTS5PI5508mI3Nwtcf4RDRyr9WFE/54LyyI5dMc24MKmGMBOo32Ewv7YFvr4/5LVqpRoPr/ergi+fzghKqU2sSoGTZS8xxkyQ+lyJjWqBVGsoU0nKXmwqPoX09//+C1A/j+JQPHkQwqLapejAxLC6oyBVU5aI30fKuB0NOIcYOsI92O/l7Ex36luAxNXV8k3nzOFRXZ85TsYWvjfwcGcUzpfZp3EDf2zHfAsJoly3JyIuOM5Hq8Uz26A4mEoFdeZ4SrvKzvsBMEUmrXBHhxkd4K/A/RDoN8EsKzp2kAWNeLIUycVgpmA==",
 			"informations": {
 				"permissions": [],
 				"errorMessage": "",
@@ -236,7 +259,7 @@
 			"9xiin2z6zjkmd3tx6ox5vumc62n56x:CMP_FIS",
 			{
 				"id": "9xiin2z6zjkmd3tx6ox5vumc62n56x",
-				"token": "djM6OXhpaW4yejZ6amttZDN0eDZveDV2dW1jNjJuNTZ4OjE6MTkyLjE2OC4wLjIwOTo1MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0ZJUzphZG1pbjptWlJTTnRHZ2NYU3R1L1N0dS9yWC96NFFTb2lEN2VWb2EvRllXUlUwYVNJPQ==|djI6MTc1OTMzODI3ODowOjE6MQ==.dCKjG1fotUaRxObADcB533VX6jozPReV2jLR3f8ttEQaG55ucFblp6jOgLkmJJKPEdQ5EwJJXmoOnEa54WHAhJlG6yY8GY3QYS+/Ug1ssgB5WziJGYlEPecfPPvXuikkqcnThsflnsEzc8Lop6zBawLNzGGSOc2ahlM2fHZSaKM8x8G1fOmsLQaL0Qdt0tiw4pfeWBd0juhqm6v+Y5aKq0Fg/v/yKjyg7O2eSLzoMlC0YPnKVRGh0moW+ZZYqLUWvuGPvJlrAXeLFw8uxfWsyyOPR4RqaRsRVM3jNBVTYkaqqQFjXXP3PurqaAO9xHIM+MM8CKwohA+SgZZWTPI7Zw=="
+				"token": "djM6OXhpaW4yejZ6amttZDN0eDZveDV2dW1jNjJuNTZ4OjE6MTkyLjE2OC4wLjIwOTo1MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0ZJUzphZG1pbjozaW1CU1FsNlBTVDhESEV6NFBXYzJENE5JRTArOE5qeG45YUJBOCtuWjdRPQ==|djI6MTc5NjgzMTE5NjowOjE6MQ==.0aDpZmo6gvjoqPYcWpRGuhRZ9tSAMoS4dBUZ7cmsSV1cdqe1BjRchCQI15m2pN5o+h1Pp/iEwvm0SovSSJV7wmLYhMuwG9/+XtirATdPhvs2aAwsGr0vmS07G/g9WeqZiQDSvZ7t9dfytvK1ywpvT9zGvxdXTItoqTyQEbV0YIC2ExRPZHdvYZbPBfRHRFJpW8cZ+Pwqm7H0ga94oxh/2ZdR01kcaPwrqtQzboL9c+nPKOY4EXjYpJSDuCCG/69FLRR+Ui5eB3lQ0EwX+421SpfAYpeY9aZzIMOVsCVDpHPcqldkMKHCTHUCl7TEeWhaiZ/piljxotiM3O1l8G8MBw=="
 			}
 		],
 		[
@@ -264,7 +287,7 @@
 			"zn6u8rw9i8emv0xw6840pwyhmto9c1:CMP_GER",
 			{
 				"id": "zn6u8rw9i8emv0xw6840pwyhmto9c1",
-				"token": "djM6em42dThydzlpOGVtdjB4dzY4NDBwd3lobXRvOWMxOjE6MTkyLjE2OC4wLjIwMzo0MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0dFUjphZG1pbjozVFFqYUxaWG1VblY1OVhCNWJwdkJJZ2ZQWWFkbXdkSUJBQm10S0ZVNjg4PQ==|djI6MTc5Mjc4NjcyOTowOjE6MQ==.F8Z3KZDw9bJMvLBMYmqbzTH4Ky0QOZPaYUhxkFGC4r2J9X8rtCUbc0Zziw6beGj3Fgjq9VCUeg5yxcNsAzauslwxLCZ8AMzXazo52DgooWlOVZq+W0s8X7Uaa88YB2zIn7P1UtM6s83GvS9x38AUKFCZMek931MiZrIs+juea4EqeDfGYGJJce95y3yq2zi3ogvc01errvF/oHetYMTOhH291AEqhWqDKHLuoSbrPNIcAiWx6eCcUWfsNBrmCswAxvOEU7Z/ne+IubtfilI6vuMTpQyt/O9jPI31f+GL4146JjPbvYkVmI7fbVApK8TLTsB4F42JOxdrvdrdYWPatg=="
+				"token": "djM6em42dThydzlpOGVtdjB4dzY4NDBwd3lobXRvOWMxOjE6MTkyLjE2OC4wLjIwMzo0MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0dFUjphZG1pbjpkYngvanFqdlF4T0UxM3hlK3gvZmZOMmJtVXZqWTR2NFJMdmtISVZTaTVrPQ==|djI6MTc5NTQ3MTA1ODowOjE6MQ==.Gq3lzd64E2L0j8k8t1BnBhopCAuyHz7VYdkbHJmAujmYWO8aAn87NW/CdN2hfS63U4Um2Dfe2lfou+aWE5k5A8dcBagJ6lObrBQt/I0e7dWZY7zat+VCFXYRADvK/RueBttig5HEifSljc5GKW9+UfBuOD4ZlFG2KDo9lu2sJfIqDSw/bCoqbicN/DRSo2RFQWISvZ0VACSjkEEDJSBBLtC7L5h/UI9/iu3QV/jbIrMol4Tw+A2oTxyNcfYtxyFQmxsUm3I2qeUFoxIPHybNNrONtjEKcozaNSsIr+JK3ui4Odhc9cU0WFTnkqkGI39kdjWJNXYgpMayGv47Ke1azQ=="
 			}
 		],
 		[
@@ -273,7 +296,42 @@
 				"id": "tyfl3onzurnmvb782bdaob2b4idzec",
 				"token": "djM6dHlmbDNvbnp1cm5tdmI3ODJiZGFvYjJiNGlkemVjOjE6MTkyLjE2OC4wLjIwMzo3MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6REVWX0dFUjphZG1pbjpySUxnek5ucUxySEtUN3ZCWHlSMFBxY2ZnK2tQWUJCQTh3ZmRLeThKOTVNPQ==|djI6MTc5MjE2OTE3NTowOjE6MQ==.g2XQotRZ3vmSDXYQx6wDXVlXTpZtbkNCnCBQ9NGqK36r2IYTbrlx255e/+captmcD2GkDFo2rLpPRxksW7tArtzq3MjnSyohDc1KG+jG2NrTnQe3Ge8D8Vjb7o024D0nAJUQtvoLUS/tUx1MAS+yxi7VvWI+e5iv8eYIMy3bzqeQvwbhnGL2HCHHoj8gsP57jRmkVMtmFOoXKSqmrMCh1t+sYCT95yNN81aUUE37Y9BUNSpSuTyp/ZrX+LM0nThjdEw59JBfjRHrM7LxvLOOSA5qG7UjEdL0r2kDlMtfWrPm/m5AZ3eJio73NWphNOQp4fl7bjWstQcgxVAX1dpBDA=="
 			}
+		],
+		[
+			"xjd01j3dlakmwuxh7zq1u283rr2lfh:MANFIL_GER",
+			{
+				"id": "xjd01j3dlakmwuxh7zq1u283rr2lfh",
+				"token": "djM6eGpkMDFqM2RsYWttd3V4aDd6cTF1MjgzcnIybGZoOjE6MTkyLjE2OC4wLjIwMzo1MDExOjA6Ny4wMC4yNDAyMjNQOjM=:djE6TUFORklMX0dFUjphZG1pbjpncDZzRHdGR3hCRjhiOGdPdWFtV0NpZ0FWeGxvVnlJbmFHZHFqd2lNSjBjPQ==|djI6MTc5NjIyNTgwMjowOjE6MQ==.r75eRtJhS9L7XSACl4gLDVdzyJW0aHYeo6YUUAyhgRRwQth17PXowHonWktlbP7mgdZmVtB3jxPUlF7lyAfJcj0hOBpt14YUpOJtvpPlDa6T+2TbAi6Im20MkJAFHR2TugwdS0vDw7JosKvwLfNY/UuUifsJF8amSr4MVPbNL/E5gM10k5Ae07zHXW7JxpgdyA2zZXGW5jabMRKVuyvhI/B5kuj1V7pfG9gUy249VztW9gQ+NK8IaKGADr2W3M3hA1TPN4hyBaFxECyo7i3zC35SzoAsmh36hnrJnHbIM4RQscCEb0b4n0DnxaslJ9QavJTv0GF60Sx1eMAnF1K5Nw=="
+			}
+		],
+		[
+			"3q593esecqemx6al6v6y0opsv633un:CMP_GER",
+			{
+				"id": "3q593esecqemx6al6v6y0opsv633un",
+				"token": "djM6M3E1OTNlc2VjcWVteDZhbDZ2Nnkwb3BzdjYzM3VuOjE6MTkyLjE2OC4wLjIwMzo0MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0dFUjphZG1pbjp4L1oyVXlpOWRUZGFvUERaMFkzU0tHb3RiRGIyMG94djFwTkFCMm03WWFBPQ==|djI6MTc5NzI1MTk0NDowOjE6MQ==.GHlo157WMTXR3maM3Ez5eTLbvlutHS+iP9dBbXiUtTN//gpHSq/ry1uE+mfqdvsd+DYoU13KzIKl/QC1bA+ziUGFdaWKxSTxdvEGwARiL+mheBTH/BVLYdHI8J6yUr2RSlvt9t5NRNRXR+cKTadMmbrHeg2fgNDk5V/J0WodR9ndPH90fX/ssw6/ts/2dAZTkyd0RqPjocKrJdGxJjCGakoLLIRZ0VpeOYrNKecqLT3o8JJG87jiLaYH0J/KKAa2j4iLQl+lXgfKe6jM8n7MYqZZb3eb/8gQo8vtPNvEsCnZzZ0UY742otcNLwGjPWpfjc6GLXqupmJRRmalvaSb/w=="
+			}
+		],
+		[
+			"ywpus736vzimxgaxs548sorgup5yv:CMP_FIS",
+			{
+				"id": "ywpus736vzimxgaxs548sorgup5yv",
+				"token": "djM6eXdwdXM3MzZ2emlteGdheHM1NDhzb3JndXA1eXY6MToxOTIuMTY4LjAuMjA5OjUwOTk6MDo3LjAwLjI0MDIyM1A6Mw==:djE6Q01QX0ZJUzphZG1pbjoyQUdyajdYZmVyVmx2Tnp2Z1d5bDg4TkJ2cm52S3k1bzExaTZEbjJXN2pVPQ==|djI6MTc5NjgzMTI2ODowOjE6MQ==.TPLUmwul9T2e8QC0Lcl9zSHX+LrC++Sh2WW/PXgCeR8qyWTi++nmEVUo//9SnCtvsdpjtxTU1vr/r/qKSaKZ9MCOsegtkSFpvQyad09CfO4fv192OHSmZGi8FOSUq52N4+3qXqUFAwNagHCBVjWpyfqMwTI6uK6yIKzxJWV0w1xortBZSHhW8gG+VzOvrAJJDjLeBm0B2TOzBmqQrbl3VHs4zkmtO8b3fUbrRdLBvBSXjTFqjoFZIJDFS/2Gv0ELMCeKD0iMYlwUPjkX8ijyjJ3hAq4zZEBle+SQ3/IF3bogZ3rn6jF3uBULBOIvDtd4TQCQlMtgCjXQbgflSCWFpA=="
+			}
+		],
+		[
+			"kz176dp845mxnibgoki0kc60pwgrt:CMP_GER",
+			{
+				"id": "kz176dp845mxnibgoki0kc60pwgrt",
+				"token": "djM6a3oxNzZkcDg0NW14bmliZ29raTBrYzYwcHdncnQ6MToxOTIuMTY4LjAuMjAzOjcwOTk6MDo3LjAwLjI0MDIyM1A6Mw==:djE6Q01QX0dFUjphZG1pbjo5WkNmMDhYZDJURTh1NTZrWENGZm9LbS9Na2FQK05NZit0VWF2Z2F5Y1A4PQ==|djI6MTc5NzYxMDg3MjowOjE6MQ==.vHOvDKA/vZu3IkDrkoU81fb40KTmObWAzU+iJkZJNTuWrx5p6s17HvvmEErUhQ8w4++Yapz81/qvySOTz+4SARNpUo3UgJy565xzZkB3CTUTb1zjGBoP+RNj4/8+PRlaJea+vB9vE79rwpn0lpXPsTwyyR0968/ZrbtHmOLaLK6HMgQHnB+ZzJs/M+eUS2hvyl9haC9/gH3iAMwnrgNnCdjwAu03p4VUjbjc4yQyU4ErrnOsPwdKstRgZuGoTQy6O5eUPUly/yXaex0++rbo8x+uZSmcJhLDpQskS35oOhSHD/iy5B8r7+KNhYrrWTfa9xVJJGTfAAl51kgbpv6P3A=="
+			}
+		],
+		[
+			"kxlf56fnbctmxrrw7fgd09femjytvb:CMP_FIS",
+			{
+				"id": "kxlf56fnbctmxrrw7fgd09femjytvb",
+				"token": "djM6a3hsZjU2Zm5iY3RteHJydzdmZ2QwOWZlbWp5dHZiOjE6MTkyLjE2OC4wLjIwOTo3MDk5OjA6Ny4wMC4yNDAyMjNQOjM=:djE6Q01QX0ZJUzphZG1pbjoyeVpucGpDbndNRElCK0ZCNm9BaTE0dUpKQzRFRGl3alJOSTZDY3lkR0lzPQ==|djI6MTc5NzUyNTg1NTowOjE6MQ==.o8lNxZiYuxokDVt3VTIC4CHrXuB7X6BBJ7fTS5PI5508mI3Nwtcf4RDRyr9WFE/54LyyI5dMc24MKmGMBOo32Ewv7YFvr4/5LVqpRoPr/ergi+fzghKqU2sSoGTZS8xxkyQ+lyJjWqBVGsoU0nKXmwqPoX09//+C1A/j+JQPHkQwqLapejAxLC6oyBVU5aI30fKuB0NOIcYOsI92O/l7Ex36luAxNXV8k3nzOFRXZ85TsYWvjfwcGcUzpfZp3EDf2zHfAsJoly3JyIuOM5Hq8Uz26A4mEoFdeZ4SrvKzvsBMEUmrXBHhxkd4K/A/RDoN8EsKzp2kAWNeLIUycVgpmA=="
+			}
 		]
 	],
-	"lastConnectedServer": "zn6u8rw9i8emv0xw6840pwyhmto9c1"
+	"lastConnectedServer": "kz176dp845mxnibgoki0kc60pwgrt"
 }

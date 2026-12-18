@@ -58,6 +58,7 @@ user function MT410TOK()
 	endif
 
 	M->C5_XDESCON	:= posicione('SE4',1,fwxFilial('SE4')+M->C5_CONDPAG,'E4_DESCRI')
+
 	fwRestArea(aArea)
 
 return lRet
@@ -390,7 +391,7 @@ static function VldGeral(nOpc,cForm)
 						nMaxDesc:= nDescItem
 					endif
 
-					if !empty(cReserva) .and. cNumPed != cNumPedCob .and. cFlDup == 'S'
+					if !empty(cReserva) .and. !empty(cNumPedCob) .and. cNumPed != cNumPedCob .and. cFlDup == 'S'
 						u_msgErro('Tes INVÁLIDO para venda por contrato pois gera duplicatas. '+CRLF+;
 									'Item: '+cValToChar(cItem)+' - '+cProduto+' - '+cDescProd+CRLF,cForm)
 						lRet	:= .F.

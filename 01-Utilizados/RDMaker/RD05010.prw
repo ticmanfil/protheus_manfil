@@ -36,11 +36,13 @@ Setor-------------: FATURAMENTO
 
 user function RD05010()
 	
-	Local 	cNf		:= '',;
-	 		cSerie	:= '',;
-	 		cNumPed	:= '',;
-	 		cNumOrc	:= '',;
-	 		cNumCtr	:= ''
+	Local 	cNf			:= '',;
+	 		cSerie		:= '',;
+	 		cNumPed		:= '',;
+	 		cNumOrc		:= '',;
+	 		cNumCtr		:= '',;
+			cSituacao	:= '',;
+			lEntregue	:= .F.
 
 	local	aArea		:= getArea(),;
 			aAreaSF2	:= SF2->(getArea()),;
@@ -75,6 +77,24 @@ user function RD05010()
 		3 - 
 	*/
 		
+	cSituacao	:= posicione('SF2',1,xFilial('SF2')+cNf+cSerie,'F2_XSTNOTA')
+	lEntregue	:= posicione('Z04',1,xFilial('Z04')+cSituacao,'Z04_FLFINA')
+	if lEntregue
+		u_msgErro('Este Pedido já foi totalmente entregue e essa operação será ABORTADO!','['+cForm+']')
+		restArea(aAreaSF2)
+		restArea(aAreaSC6)
+		restArea(aAreaSC5)
+		restArea(aAreaSD2)
+		restArea(aArea)
+
+		dbSelectArea('ADA')
+		ADA->(dbSetOrder(1))
+		ADA->(dbGoTop())
+		ADA->(dbSeek(xFilial('ADA')+cNumCtr))
+
+		return
+	endif
+
 	dbSelectArea('SD2')
 	SD2->(dbSetOrder(3))
 	SD2->(dbGoTop())
@@ -223,17 +243,17 @@ static function FSlavaCtr(cNf, cSerie, cNumPed, cNumOrc)
 			cStatus		:= '',;
 			mObs
 			
-	local	cItem		:= 0
-			cProduto	:= ''
-			nQtdVen		:= 0.0
-			nPrcVen		:= 0.0
-			cTes		:= ''
-			nPrcUnit	:= 0.0
-			cLocal		:= ''
-			cDescProd	:= ''
-			cUM			:= ''
-			cSegUm		:= ''
-			nDescont	:= 0.0
+	local	cItem		:= 0,;
+			cProduto	:= '',;
+			nQtdVen		:= 0.0,;
+			nPrcVen		:= 0.0,;
+			cTes		:= '',;
+			nPrcUnit	:= 0.0,;
+			cLocal		:= '',;
+			cDescProd	:= '',;
+			cUM			:= '',;
+			cSegUm		:= '',;
+			nDescont	:= 0.0,;
 			nValDesc	:= 0.0
 	
 	local	aArea		:= getArea(),;
@@ -276,15 +296,12 @@ static function FSlavaCtr(cNf, cSerie, cNumPed, cNumOrc)
 			ADA->ADA_EMISSA	:= dEmissao
 			ADA->ADA_CODCLI	:= cCodCli
 			ADA->ADA_LOJCLI	:= cLjCli
-			//ADA->ADA_NOMCLI	:= cNomCli
 			ADA->ADA_CONDPG	:= cCondPgto
 			ADA->ADA_XDSCPG	:= cDescPgto
 			ADA->ADA_TABELA	:= cTabela
 			ADA->ADA_VEND1	:= cVend
 			ADA->ADA_XNVEN1	:= cNomVend
-			//ADA->ADA_COMIS1	:= nComis
 			ADA->ADA_MOEDA	:= cMoeda
-			//ADA->ADA_FILENT	:= cFilent
 			ADA->ADA_TIPLIB	:= cTipLib
 			ADA->ADA_STATUS	:= cStatus
 			ADA->ADA_XOBS	:= mObs

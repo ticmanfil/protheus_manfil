@@ -154,7 +154,7 @@ static function ImpVia(cArquivo,pNumPed,pNumDoc,pImp,pVia,lImprimiu,pSerie)
 								cArquivo;		//no do arquivo a ser gerado
 								,IMP_SPOOL;		//tipo de impressão, pode ser IMP_PDF, IMP_SPOOL
 								,.F.;			//ajustar para legados, se for .T. ajusta a impressão para ficar igual a impressão feita pelos legados, se for .F. utiliza o framework de impressão do protheus
-								,getTempPath();	//caminho onde o arquivo será salvo, pode ser um caminho local ou de rede, ex: 'C:\temp' ou '\\servidor\pasta'
+								,getTempPath(.T.,.F.);	//caminho onde o arquivo será salvo, pode ser um caminho local ou de rede, ex: 'C:\temp' ou '\\servidor\pasta'
 								,.T.;			//desabilitar tela de configuração da impressão, se for .T. a tela de configuração não será exibida e a impressão será feita com as configurações PADHRão do sistema, se for .F. a tela de configuração será exibida para o usuário escolher as opções de impressão
 								,.F.;			//imprimir relatório de teste, se for .T. o framework de impressão do protheus irá imprimir um relatório de teste para verificar se a configuração da impressão está correta, se for .F. a impressão será feita normalmente
 								,;				//objeto do tipo FWPrintSetup para configurar a impressão, se for passado um objeto do tipo FWPrintSetup o framework de impressão do protheus irá utilizar as configurações definidas no objeto, se for .F. o framework de impressão do protheus irá utilizar as configurações PADHRão do sistema

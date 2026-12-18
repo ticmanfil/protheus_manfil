@@ -173,9 +173,9 @@ static function MenuDef()
 	aadd(aRotina,{'Cancela Movimenta Veiculo'	, 'U_MV39001F()'		, 0, 8, 0, nil})
 
 	//if RetCodUsr()="000000"
-	if u_EstaGrp(__CUSERID,'000000')
+	//if u_EstaGrp(__CUSERID,'000000')
 		aadd(aRotina,{'Cancela Processar Entrega'	, 'U_MV39001E()'		, 0, 8, 0, nil})
-	endif
+	//endif
 
 	aadd(aRotina,{'Imprimir'					, 'U_FIMP("C")'			, 0, 8, 0, nil})
 	aadd(aRotina,{'Romaneio Carga'				, 'U_FIMP("R")'			, 0, 8, 0, nil})

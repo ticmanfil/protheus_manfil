@@ -31,6 +31,7 @@ Setor-------------: FINANCEIRO
 =====================================================================================================================================
 /*/
 user function MV06004()
+	local cFiltroTela := 'CONCILIADO == .T.'
 
 	private cCadastro 	:= '[MV06004] - Conferencia de Pedidos',;
 			aBrows		as object,;
@@ -61,6 +62,7 @@ user function MV06004()
 	oBrowse:setAmbiente(.T.) 
 	oBrowse:setTemporary(.T.)
 	oBrowse:setFields(aBrows)
+	oBrowse:SetFilterDefault(cFiltroTela)
 
 	oBrowse:SetIgnoreARotina(.T.)
 	oBrowse:SetMenuDef('MV06004')
@@ -316,6 +318,7 @@ static function CriaCampo()
 	aadd(aCposCab,{'VENDEDOR','C',60,0,''})
 	aadd(aCposCab,{'USUARIO','C',60,0,''})
 	aadd(aCposCab,{'CONCILIADO','L',1,0,''})
+	aadd(aCposCab,{'OBS','C',255,0,''})
 	//aadd(aCposCab,{'OK','C',2,0,''})
 
 return aCposCab
@@ -334,6 +337,7 @@ static function CriaTit()
 	aadd(aTitulos,'Vendedor')
 	aadd(aTitulos,'Usuário')
 	aadd(aTitulos,'Conciliado')
+	aadd(aTitulos,'Observações')
 	//aadd(aTitulos,'OK')
 
 return aTitulos
@@ -409,7 +413,7 @@ static function CarregaDados()
 			(cAlisCab)->VENDEDOR	:= TMP1->VENDEDOR
 			(cAlisCab)->USUARIO		:= TMP1->USUARIO
 			(cAlisCab)->CONCILIADO	:= iif(TMP1->CONCILIADO == 'T',.T.,.F.)
-			//(cAlisCab)->OK			:= space(2)
+			(cAlisCab)->OBS			:= TMP1->OBS
 			(cAlisCab)->(MsUnLock())
 		endif
 

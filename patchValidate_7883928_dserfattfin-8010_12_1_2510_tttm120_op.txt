@@ -1,0 +1,10 @@
+Patch Validation problems for c:/#arquivos/atualizacao/PACOTE_DE_CORRECAO_7883928_DSERFATTFIN-8010_12.1.2510/7883928_dserfattfin-8010_12_1_2510_tttm120_op.ptm
+----------------------------------------------------------------------------------------------------
+Patch Date          | RPO Date            | Filename
+----------------------------------------------------------------------------------------------------
+11/12/2026 08:06:03 | 15/12/2026 00:35:18 | ENGXFUNP.PRW
+16/12/2024 10:39:16 | 16/12/2024 12:07:03 | GFIN.TABLES.SERVICE_EN.TRES
+16/12/2024 10:39:16 | 16/12/2024 12:07:03 | GFIN.TABLES.SERVICE_ES.TRES
+16/12/2024 10:39:16 | 16/12/2024 12:07:03 | GFIN.TABLES.SERVICE_PT-BR.TRES
+01/09/2023 02:09:43 | 19/05/2024 01:40:25 | GFIN.TABLES.SERVICE_PT-PT.TRES
+16/12/2024 10:39:16 | 16/12/2024 12:07:03 | GFIN.TABLES.SERVICE_RU.TRES

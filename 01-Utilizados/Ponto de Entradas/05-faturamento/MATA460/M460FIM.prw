@@ -52,7 +52,7 @@ user function M460FIM()
 
 	local	nValor		as numeric,;
 			cTpVend		as caracter
-
+			
 	aArea		:= fwgetArea()
 	aAreaSC5	:= SC5->(fwgetArea())
 	aAreaSF2	:= SF2->(fwgetArea())
@@ -105,7 +105,7 @@ user function M460FIM()
 		if cTipoEnt	== 'D'
 			u_MovSitPed(SF2->F2_SERIE, SF2->F2_DOC, '12', dDataBase, time())	// ENTREGA DIRETO
 		endif
-	 
+
 	elseif cAmbiente == '2'
 		dbSelectArea('Z50')
 		Z50->(dbSetOrder(3))
@@ -245,4 +245,5 @@ static function BuscaTpE4(pCodigo)
 	restArea(aArea)
 
 return cTipo
+
 

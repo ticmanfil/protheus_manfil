@@ -187,9 +187,9 @@ static function pPesqDados()
 			lRet:= .F.
 		endif
 
-		if lRet .and. alltrim(cTipoEnt) == 'E' .and. nValor < 500 .and. nFrete < 20 .and. cUFEnt == 'MG' .and. cCodMunEnt == '04007' .and. !RetCodUsr()$"000000 0000006 0000030"
+		if lRet .and. alltrim(cTipoEnt) == 'E' .and. nValor < 600 .and. nFrete < 30 .and. cUFEnt == 'MG' .and. cCodMunEnt == '04007' .and. !RetCodUsr()$"000000 0000006 0000030"
 			u_msgErro('Frete inválido!!!'+CRLF;
-					+'Valor frete menor que R$ 20,00.')
+					+'Valor frete menor que R$ 30,00.')
 			lRet:= .F.
 
 		elseif cTipoEnt != 'E' .and. nFrete > 0
@@ -303,6 +303,12 @@ static function XVALID(pCampo,cTipoEnt,cUFEnt,cCodMunEnt,cMunEnt,cEndEnt,cQtdVia
 				endif
                 CC2->(dbCloseArea())
 			endif
+		endif
+
+	elseif pCampo == 7
+		if alltrim(cTipoEnt) = 'E'
+			apMsgAlert('Campo ENDEREÇO não preenchido!',cForm)
+			lRet:= .F.
 		endif
 
 	elseif pCampo == 7

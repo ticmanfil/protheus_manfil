@@ -99,7 +99,7 @@ user function ORCFAT()
 	cNomePDF := cNomePDF+"_"+SCJ->CJ_NUM
 
 	Private _plAdjustToLegacy := .F.
-	Private cPathInServer := GetTempPath() 
+	Private cPathInServer := getTempPath(.T.,.F.)
 	Private lDisabeSetup := .T. 		// .t. desabilita a tela de configuração de impressao
 
 	private lVlUnit
@@ -467,7 +467,7 @@ Static Function ImpRodape(xnVia)
 	_nLinBox += _nEspacador
 	oPrinter:SayAlign(_nLinBox , _nColIni+3, "  de imposto entre estados (DIFAL) em cima do preço de cada produto",oFont10:oFont ,_nColFim,,,0,1)
 	_nLinBox += _nEspacador
-	oPrinter:SayAlign(_nLinBox , _nColIni+3, "* FRETE INCLUSO PARA COMPRAS ACIMA R$ 500,00.",oFont10:oFont ,_nColFim,,,0,1)
+	oPrinter:SayAlign(_nLinBox , _nColIni+3, "* FRETE INCLUSO PARA COMPRAS ACIMA R$ 600,00.",oFont10:oFont ,_nColFim,,,0,1)
 	_nLinBox += _nEspacador
 	oPrinter:SayAlign(_nLinBox , _nColIni+3, "* AJUDANTE DE DESCARGA sob RESPONSABILIDADE do CLIENTE",oFont10:oFont ,_nColFim,,,0,1)
 	_nLinBox += _nEspacador

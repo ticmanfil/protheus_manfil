@@ -42,7 +42,7 @@ user function RL39002(pCarga, pSeqCarga)
 
 	/*Parametros para geração da impressão*/
 	local	lAdToLegacy	:= .T.,;
-			cPath		:= "C:\TEMP\",;
+			cPath		:= getTempPath(.T.,.F.),;	//"C:\TEMP\",;
 			lDisabeSetup	:= .T.				// .t. desabilita a tela de configuração de impressao
 
 	private	lImprimiu	:= .F.
@@ -52,7 +52,7 @@ user function RL39002(pCarga, pSeqCarga)
 	cImp		:= ''
 	cNArq		:= 'Carga_'+cControle+'_'+dtos(date())+strtran(time(),':','')
 
-	oPrinter := FWMSPrinter():New(cNArq, IMP_SPOOL, lAdToLegacy,cPath,lDisabeSetup,.F., ,cImp)
+	oPrinter := FWMSPrinter():New(cNArq, IMP_SPOOL, lAdToLegacy, cPath, lDisabeSetup, .F., , cImp)
 	//if GetMv("MV_XPRGER")==cImp
 		oPrinter:SetDevice(IMP_PDF) //IMP_SPOOL=IMPRESSORA, IMP_PDF=PDF
 	//else
